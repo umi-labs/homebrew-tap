@@ -1,25 +1,25 @@
 class Porter < Formula
   desc "Porter is a CLI for migrating content between CMS platforms."
   homepage "https://github.com/umi-labs/porter"
-  version "2.3.0"
+  version "2.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/umi-labs/porter/releases/download/v2.3.0/porter-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "243650e0ca91020b416cc3b7bb60615544263de2ecf0bfc16a2d0d82888ab79c"
+      url "https://github.com/umi-labs/porter/releases/download/v2.4.0/porter-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "46ed524da61a976812aef33d8ea3e79b241f667cf2e95fb0bd4fd8726f813a2d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/umi-labs/porter/releases/download/v2.3.0/porter-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "b5ef24c81ff4bb4d0f80ce337386461a40a76c4809c590cc98cfbda0de47e843"
+      url "https://github.com/umi-labs/porter/releases/download/v2.4.0/porter-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "a28bf692585a00680928501052f0df3dcccbb32300a2fc6a6d7cb7f8855be87c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/umi-labs/porter/releases/download/v2.3.0/porter-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "7ef3f0776e835d1619e08e073145c14c2843e67e0e07046f5bc6a03ea255f9cc"
+      url "https://github.com/umi-labs/porter/releases/download/v2.4.0/porter-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "eda90e1161118fe5788d9e6a9b6b309f1c7918f2879da4aacb99317927ff318f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/umi-labs/porter/releases/download/v2.3.0/porter-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "4949e935a8c7b6cf310b21354b70591069670f28499ad74d3b92b41e3be37639"
+      url "https://github.com/umi-labs/porter/releases/download/v2.4.0/porter-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "ec0dfb13c47c76b9129ec0b02fca27a78e8c35f94a0f24bc10285a123b4d5722"
     end
   end
   license "MIT"
