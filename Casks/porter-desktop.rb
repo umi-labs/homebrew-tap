@@ -1,9 +1,9 @@
 cask "porter-desktop" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "2.2.2"
-  sha256 arm:   "69cf027b234be430f0b66d31bc95ec5f168285e44d395a67f804af57c3848047",
-         intel: "02920e6a65c6f77b5d02d591cc97b990dc01b7f9d084ab2fcbf1e32275fe1284"
+  version "2.3.0"
+  sha256 arm:   "9392ed9c4ef953a0f74d17af0126e7f3484cf9d0c979fba96e325040135f0adf",
+         intel: "785b7bd564c74893c7dd02d93a0508677198e8f815e25e237daa1810817551cd"
 
   url "https://github.com/umi-labs/porter/releases/download/v#{version}/Porter_#{version}_#{arch}.dmg"
   name "Porter"
